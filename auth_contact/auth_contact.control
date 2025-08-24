@@ -1,0 +1,5 @@
+# auth_contact extension
+comment = 'User creation hook with contact info enforcement'
+default_version = '1.0'
+relocatable = false
+module_pathname = '$libdir/auth_contact'
